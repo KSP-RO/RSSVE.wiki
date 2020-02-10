@@ -25,7 +25,7 @@ _Note: this list may be outdated for 1.7.3. In that case, better to refer to [ou
 
 ## Install RSSVE
 
-Download [Real Solar System Visual Enhancements](🚧 FIXME: dead link! 🚧)(https://github.com/PhineasFreak/RSSVE/tags), version 1.7.3-RC1 if you are on 1.7.3, check the table below otherwise. 
+Download [Real Solar System Visual Enhancements] (https://github.com/KSP-RO/RSSVE/releases), version 1.7.3-RC1 if you are on 1.7.3, check the table below otherwise. 
 
 ## Confirm Installation
 
