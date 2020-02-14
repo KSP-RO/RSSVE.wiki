@@ -49,7 +49,7 @@ Make sure your final installation tree looks like this, plus whatever other mods
 _Note: if you are upgrading then it is necessary to completely remove any previous versions of RSSVE that you have installed._
 
 ## Select textures
-In your new /GameData/RSSVE/Textures/MainTextures folder, there should be a number of folders, most of which end in _LR or _HR. It should look like this:
+~~In your new /GameData/RSSVE/Textures/MainTextures folder, there should be a number of folders, most of which end in _LR or _HR. It should look like this:~~
 
     + GameData/
         + RSSVE/
@@ -69,7 +69,7 @@ In your new /GameData/RSSVE/Textures/MainTextures folder, there should be a numb
                        - VenusClouds_HR
                        - VenusClouds_LR
 
-You'll need to rename all the folders so that they don't have _LR or _HR on the end. Depending on your computer hardware you have the option to keep either the low resolution (LR, 4K & 8K textures) or the high resolution (H, 16K & 32K textures) cloud packs. Delete whichever ones you don't want. 
+~~You'll need to rename all the folders so that they don't have _LR or _HR on the end. Depending on your computer hardware you have the option to keep either the low resolution (LR, 4K & 8K textures) or the high resolution (H, 16K & 32K textures) cloud packs. Delete whichever ones you don't want.~~
 
 _Note: the high resolution cloud pack requires at least 16 GB of system RAM and 4 GB of VRAM and it is currently only applicable for the Earth and Jupiter._
 
